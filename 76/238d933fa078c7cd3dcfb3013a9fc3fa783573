@@ -1,0 +1,14 @@
+README.md
+  h_e81853c41416fb 44,47,64-68,74,81-82,84,87,89-91,94
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "76238d933fa078c7cd3dcfb3013a9fc3fa783573",
+  "prompts": {},
+  "humans": {
+    "h_e81853c41416fb": {
+      "author": "RafaSG13 <rafasrrg13@gmail.com>"
+    }
+  }
+}
