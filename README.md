@@ -41,10 +41,10 @@ A small agent loop (model → tools → model) with a Textual UI, written so tha
 - Tools, slash commands, providers, hooks, panels, themes and modes are all extensions. The model knows the API: it writes its own, hot-reloads them and uses them in the same turn.
 - Sub-agents with their own tools, model and provider, tracked by agent id; modes restrict which tools the model may use (a plan/build pair ships in the marketplace).
 - Safe by default: confirmations, allow/deny permission rules, a project's extensions run only after `/trust`, global installs show a static scan of the code first, and edits are refused on files that changed since the model read them.
-- [minimal-marketplace](https://github.com/RafaSG13/minimal-marketplace): the default git-based marketplace, with 50 extensions, tools, widgets and themes, versioned by extension API and checked in CI against every change to minimal.
+- [minimal-marketplace](https://github.com/RafaSG13/minimal-marketplace): the default git-based marketplace, with more than 70 extensions, tools, widgets and themes (MCP servers, skills, an OS sandbox for `bash`, plan/build modes, PR-review agents), versioned by extension API and checked in CI against every change to minimal.
 
 ```bash
-uv tool install mnml-agent        # or: brew install rafasg13/tap/minimal
+uv tool install 'mnml-agent[all]'   # Claude, Gemini and OpenAI-compatible; or: brew install rafasg13/tap/minimal (Claude only)
 ```
 
 ### [Pandora](https://github.com/RafaSG13/Pandora) · a terminal vault for secrets
@@ -61,33 +61,37 @@ uv tool install mnml-agent        # or: brew install rafasg13/tap/minimal
 
 A full-screen TUI plus a scriptable CLI that keep API keys, tokens and passwords out of dotfiles and shell history.
 
-- Master-password vault: names, notes and values encrypted with Argon2id and XChaCha20-Poly1305; values also kept in the OS keyring (macOS Keychain, Windows Credential Manager, Linux Secret Service) under random IDs.
-- `get`, `add`, `run` (injects secrets into one process only), `gen`, encrypted `export`/`import` with age, tags and multi-line secrets such as SSH keys.
-- A clipboard that clears itself after 15 seconds and is kept out of clipboard history on macOS and Windows, an idle lock that drops the key from memory, and safe concurrent writes from several processes.
-- No network, no telemetry. Releases with checksums and a written threat model.
+- Master-password vault: names, notes and values sealed in a single file with Argon2id and XChaCha20-Poly1305. No OS keyring needed, so it also runs on headless servers, containers and WSL.
+- `get`, `add`, `run` (injects secrets into one process only), `env`, `gen`, encrypted `export`/`import` with age, tags and multi-line secrets such as SSH keys.
+- Sharing between machines without a network: signed files encrypted for a trusted peer (`pandora id`, `pandora peer`, `export --to`).
+- A clipboard that clears itself after 15 seconds, even after quitting, and is kept out of clipboard history on macOS, Windows and Wayland; an idle lock that drops the key from memory; safe concurrent writes from several processes.
+- No network, no telemetry. Releases with checksums and build-provenance attestations, a written threat model and a [documentation site](https://rafasg13.github.io/Pandora/).
 
 ```bash
 brew install rafasg13/tap/pandora
 ```
 
-### [Messup](https://github.com/RafaSG13/ios-messup) · personal finance for iOS 26
+### [Messup](https://github.com/RafaSG13/ios-messup) · personal finance for iOS 27
 
 <p align="center">
   <a href="https://github.com/RafaSG13/ios-messup"><img src="https://raw.githubusercontent.com/RafaSG13/ios-messup/HEAD/docs/messup-header.png" alt="Messup: expense and payment tracking for the beautifully absent-minded" width="100%"></a>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/iOS-26%2B-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS 26+">
-  <img src="https://img.shields.io/badge/Swift-6-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift 6">
+  <img src="https://img.shields.io/badge/iOS-27%2B-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS 27+">
+  <img src="https://img.shields.io/badge/Swift-6.2-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift 6.2">
   <img src="https://img.shields.io/badge/SwiftData-local--only-0A84FF?style=for-the-badge" alt="SwiftData, local-only">
+  <img src="https://img.shields.io/badge/Apple_Intelligence-on--device-000000?style=for-the-badge&logo=apple&logoColor=white" alt="Apple Intelligence, on-device">
 </p>
 
-Expense, income and savings tracker, my university final project rebuilt as a local-only app: no backend, no login, no third-party dependencies.
+Expense, income and shared-money tracker, my university final project rebuilt as a local-only app: no backend, no login, no third-party dependencies. [Website](https://rafasg13.github.io/ios-messup/).
 
-- SwiftUI with Liquid Glass, SwiftData on device, Swift 6 language mode; Model-View with `@Observable` services injected through the environment.
+- SwiftUI with Liquid Glass, SwiftData on device, Swift 6.2 with default MainActor isolation; Model-View with `@Observable` services injected through the environment.
+- On-device Apple Intelligence (Foundation Models): quick add from text, a photo or a scanned receipt, category suggestions, a streamed period summary, and an Assistant tab whose tools create, update or delete records (deletions ask first). Hidden when the model is unavailable.
+- Money lent to and borrowed from people (picked from Contacts), with repayments, a balance per person and "Settle up".
 - Monthly and per-category budgets with notifications at 80 % and 100 %, period comparisons with projections, spending insights and CSV export.
 - An App Intent to log an expense from Siri, Shortcuts, Spotlight or the Action button.
-- Shared components in a local SPM design-system package; logic covered with Swift Testing.
+- Shared components in a local SPM design-system package; logic covered by 169 Swift Testing tests.
 
 ### [NavigatorUI](https://github.com/RafaSG13/NavigatorUI) · navigation for SwiftUI on UINavigationController
 
