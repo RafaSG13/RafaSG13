@@ -72,16 +72,16 @@ A Go CLI that answers "did this change make my agent better?" with numbers inste
 git clone https://github.com/RafaSG13/flare && cd flare && make build
 ```
 
-### [minimal](https://github.com/RafaSG13/Minimal) · a coding-agent harness for the terminal
+### [minimal](https://github.com/RafaSG13/Minimal) · a minimal, extensible coding agent for the terminal
 
 <p align="center">
-  <a href="https://github.com/RafaSG13/Minimal"><img src="https://raw.githubusercontent.com/RafaSG13/Minimal/HEAD/assets/banner.svg" alt="minimal: bare by default, yours by config" width="100%"></a>
+  <a href="https://github.com/RafaSG13/Minimal"><img src="https://raw.githubusercontent.com/RafaSG13/Minimal/main/assets/brand/banner.svg?sanitize=true" alt="minimal — bare by default. yours by config." width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://pypi.org/project/mnml-agent/"><img src="https://img.shields.io/pypi/v/mnml-agent?style=for-the-badge&color=6f86f4&label=PyPI" alt="PyPI version"></a>
-  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11+">
-  <img src="https://img.shields.io/badge/UI-Textual-b665ea?style=for-the-badge" alt="UI: Textual">
+  <a href="https://pypi.org/project/mnml-agent/"><img src="https://img.shields.io/pypi/v/mnml-agent?style=flat-square&label=pypi&labelColor=111111&color=3a3a3a" alt="PyPI version"></a>
+  <a href="https://pypi.org/project/mnml-agent/"><img src="https://img.shields.io/pypi/pyversions/mnml-agent?style=flat-square&labelColor=111111&color=3a3a3a" alt="Supported Python versions"></a>
+  <a href="https://github.com/RafaSG13/Minimal/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-3a3a3a?style=flat-square&labelColor=111111" alt="MIT License"></a>
 </p>
 
 A small agent loop (model → tools → model) with a Textual UI, written so that every piece can be read in one sitting and replaced from a single Python file. Works with Claude, Gemini and any OpenAI-compatible server (OpenAI, OpenRouter, Ollama, LM Studio) on one provider-neutral history, so you can switch provider mid-conversation.
@@ -89,7 +89,7 @@ A small agent loop (model → tools → model) with a Textual UI, written so tha
 - Tools, slash commands, providers, hooks, panels, themes and modes are all extensions. The model knows the API: it writes its own, hot-reloads them and uses them in the same turn.
 - Sub-agents with their own tools, model and provider, tracked by agent id; modes restrict which tools the model may use (a plan/build pair ships in the marketplace).
 - Safe by default: confirmations, allow/deny permission rules, a project's extensions run only after `/trust`, global installs show a static scan of the code first, and edits are refused on files that changed since the model read them.
-- [minimal-marketplace](https://github.com/RafaSG13/minimal-marketplace): the default git-based marketplace, with more than 70 extensions, tools, widgets and themes (MCP servers, skills, an OS sandbox for `bash`, plan/build modes, PR-review agents), versioned by extension API and checked in CI against every change to minimal.
+- [minimal-marketplace](https://github.com/RafaSG13/minimal-marketplace): the default git-based marketplace, with more than 60 extensions, tools, widgets and themes (MCP servers, skills, an OS sandbox for `bash`, plan/build modes, PR-review agents), versioned by extension API and checked in CI against every change to minimal.
 
 ```bash
 uv tool install 'mnml-agent[all]'   # Claude, Gemini and OpenAI-compatible; or: brew install rafasg13/tap/minimal (Claude only)
