@@ -24,29 +24,6 @@ That code lives in private repositories. The projects below are personal.
 
 ## Projects
 
-### [minimal](https://github.com/RafaSG13/Minimal) · a coding-agent harness for the terminal
-
-<p align="center">
-  <a href="https://github.com/RafaSG13/Minimal"><img src="https://raw.githubusercontent.com/RafaSG13/Minimal/HEAD/assets/banner.svg" alt="minimal: bare by default, yours by config" width="100%"></a>
-</p>
-
-<p align="center">
-  <a href="https://pypi.org/project/mnml-agent/"><img src="https://img.shields.io/pypi/v/mnml-agent?style=for-the-badge&color=6f86f4&label=PyPI" alt="PyPI version"></a>
-  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11+">
-  <img src="https://img.shields.io/badge/UI-Textual-b665ea?style=for-the-badge" alt="UI: Textual">
-</p>
-
-A small agent loop (model → tools → model) with a Textual UI, written so that every piece can be read in one sitting and replaced from a single Python file. Works with Claude, Gemini and any OpenAI-compatible server (OpenAI, OpenRouter, Ollama, LM Studio) on one provider-neutral history, so you can switch provider mid-conversation.
-
-- Tools, slash commands, providers, hooks, panels, themes and modes are all extensions. The model knows the API: it writes its own, hot-reloads them and uses them in the same turn.
-- Sub-agents with their own tools, model and provider, tracked by agent id; modes restrict which tools the model may use (a plan/build pair ships in the marketplace).
-- Safe by default: confirmations, allow/deny permission rules, a project's extensions run only after `/trust`, global installs show a static scan of the code first, and edits are refused on files that changed since the model read them.
-- [minimal-marketplace](https://github.com/RafaSG13/minimal-marketplace): the default git-based marketplace, with more than 70 extensions, tools, widgets and themes (MCP servers, skills, an OS sandbox for `bash`, plan/build modes, PR-review agents), versioned by extension API and checked in CI against every change to minimal.
-
-```bash
-uv tool install 'mnml-agent[all]'   # Claude, Gemini and OpenAI-compatible; or: brew install rafasg13/tap/minimal (Claude only)
-```
-
 ### [Pandora](https://github.com/RafaSG13/Pandora) · a terminal vault for secrets
 
 <p align="center">
@@ -69,6 +46,53 @@ A full-screen TUI plus a scriptable CLI that keep API keys, tokens and passwords
 
 ```bash
 brew install rafasg13/tap/pandora
+```
+
+### [Flare](https://github.com/RafaSG13/flare) · evaluate and optimize coding-agent harnesses
+
+<p align="center">
+  <a href="https://github.com/RafaSG13/flare"><img src="https://raw.githubusercontent.com/RafaSG13/flare/HEAD/assets/flare-logo.svg" alt="Flare: a blue flame inside a circular progress gauge" width="100%"></a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white" alt="Go">
+  <img src="https://img.shields.io/badge/harnesses-claude--code%20%C2%B7%20omp%20%C2%B7%20pi-0891b2?style=for-the-badge" alt="Harnesses: claude-code, omp, pi">
+  <img src="https://img.shields.io/badge/dependencies-none-2ea44f?style=for-the-badge" alt="No dependencies">
+</p>
+
+A Go CLI that answers "did this change make my agent better?" with numbers instead of impressions. It runs an experiment (cases plus evaluators) through a coding-agent harness, captures the traces and API requests, and scores every sample.
+
+- Harness adapters for Claude Code, omp and pi, with a capture proxy that records requests, latencies and token usage on every run.
+- Evaluators on the output (`exact`, `contains`, `regex`, `yes_no`) and on the trace (`tool_called`, `tool_sequence`, `skill_used`, `max_tool_calls`, `no_tool_errors`).
+- Repeated samples with bootstrap confidence intervals, an adaptive sampling budget, and `flare compare`, which says adopt, reject or inconclusive instead of trusting a single run.
+- Reports with findings: bloated context, duplicated skills, redundant tool calls, hesitation.
+- Driven by the agent itself through the `flare-optimize` skill: baseline, one change from one hypothesis, compare, keep it only if it wins. Standard library only.
+
+```bash
+git clone https://github.com/RafaSG13/flare && cd flare && make build
+```
+
+### [minimal](https://github.com/RafaSG13/Minimal) · a coding-agent harness for the terminal
+
+<p align="center">
+  <a href="https://github.com/RafaSG13/Minimal"><img src="https://raw.githubusercontent.com/RafaSG13/Minimal/HEAD/assets/banner.svg" alt="minimal: bare by default, yours by config" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://pypi.org/project/mnml-agent/"><img src="https://img.shields.io/pypi/v/mnml-agent?style=for-the-badge&color=6f86f4&label=PyPI" alt="PyPI version"></a>
+  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python 3.11+">
+  <img src="https://img.shields.io/badge/UI-Textual-b665ea?style=for-the-badge" alt="UI: Textual">
+</p>
+
+A small agent loop (model → tools → model) with a Textual UI, written so that every piece can be read in one sitting and replaced from a single Python file. Works with Claude, Gemini and any OpenAI-compatible server (OpenAI, OpenRouter, Ollama, LM Studio) on one provider-neutral history, so you can switch provider mid-conversation.
+
+- Tools, slash commands, providers, hooks, panels, themes and modes are all extensions. The model knows the API: it writes its own, hot-reloads them and uses them in the same turn.
+- Sub-agents with their own tools, model and provider, tracked by agent id; modes restrict which tools the model may use (a plan/build pair ships in the marketplace).
+- Safe by default: confirmations, allow/deny permission rules, a project's extensions run only after `/trust`, global installs show a static scan of the code first, and edits are refused on files that changed since the model read them.
+- [minimal-marketplace](https://github.com/RafaSG13/minimal-marketplace): the default git-based marketplace, with more than 70 extensions, tools, widgets and themes (MCP servers, skills, an OS sandbox for `bash`, plan/build modes, PR-review agents), versioned by extension API and checked in CI against every change to minimal.
+
+```bash
+uv tool install 'mnml-agent[all]'   # Claude, Gemini and OpenAI-compatible; or: brew install rafasg13/tap/minimal (Claude only)
 ```
 
 ### [Messup](https://github.com/RafaSG13/ios-messup) · personal finance for iOS 27
