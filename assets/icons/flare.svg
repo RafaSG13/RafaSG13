@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" role="img" aria-label="Flare">
+<clipPath id="tile"><rect width="100" height="100" rx="23"/></clipPath>
+<g transform="translate(1 2)"><g clip-path="url(#tile)"><rect width="100" height="100" fill="#082f49"/><g transform="translate(14 14) scale(.6)">
+  <defs>
+    <linearGradient id="flare-icon-outer" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" /><stop offset="100%" stop-color="#0369a1" />
+    </linearGradient>
+    <linearGradient id="flare-icon-inner" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe" /><stop offset="100%" stop-color="#38bdf8" />
+    </linearGradient>
+  </defs>
+  <path d="M 24.6 97.4 A 50 50 0 1 1 95.4 97.4" fill="none" stroke="#7dd3fc" stroke-width="5" stroke-linecap="round" opacity="0.35" />
+  <path d="M 24.6 97.4 A 50 50 0 1 1 103.3 37" fill="none" stroke="#22d3ee" stroke-width="5" stroke-linecap="round" />
+  <circle cx="103.3" cy="37" r="5" fill="#e0f2fe" stroke="#22d3ee" stroke-width="2.5" />
+  <g transform="translate(25, 12) scale(0.8)">
+    <path d="M 42 110 C 20 110, 10 92, 14 74 C 17 62, 26 56, 28 42 C 36 48, 38 56, 38 62 C 46 54, 50 40, 44 20 C 62 32, 76 56, 72 82 C 70 100, 58 110, 42 110 Z" fill="url(#flare-icon-outer)" stroke="#bae6fd" stroke-width="2.5" stroke-linejoin="round" />
+    <path d="M 42 105 C 30 105, 24 96, 28 86 C 31 79, 37 76, 38 68 C 47 74, 54 84, 52 94 C 50 101, 47 105, 42 105 Z" fill="url(#flare-icon-inner)" />
+  </g>
+</g></g><rect x=".5" y=".5" width="99" height="99" rx="22.5" fill="none" stroke="#8b949e" stroke-opacity=".35"/></g>
+<path fill="#747d87" transform="translate(29.2 113.4)" d="M0 13.3V0.3H8.6V2.5H2.8V5.5H7.2V7.5H2.8V13.3ZM11.1 13.3Q10.7 12.8 10.5 12.1Q10.3 11.5 10.3 10.4V0H13V10.1Q13 11.3 13.2 12Q13.5 12.8 14 13.2V13.3ZM18.9 13.5Q17.5 13.5 16.6 12.9Q15.7 12.2 15.3 11Q14.9 9.8 14.9 8.3Q14.9 6.8 15.3 5.6Q15.8 4.4 16.6 3.8Q17.6 3.1 18.9 3.1Q20 3.1 20.6 3.5Q21.3 4 21.7 4.6H22.1V3.3H24.6V13.3H22.1V12H21.7Q21.3 12.7 20.6 13.1Q20 13.5 18.9 13.5ZM19.6 11.6Q20.6 11.6 21.3 10.7Q21.9 9.9 21.9 8.3Q21.9 6.8 21.3 5.9Q20.6 5 19.6 5Q18.7 5 18.2 5.9Q17.7 6.7 17.7 8.3Q17.7 10 18.2 10.8Q18.7 11.6 19.6 11.6ZM27 13.3V3.3H29.5V5.2H29.9Q30 4.7 30.2 4.2Q30.5 3.8 31.1 3.5Q31.6 3.2 32.6 3.2H33.1V5.7H32.4Q31 5.7 30.3 6.4Q29.7 7.1 29.7 8.5V13.3ZM39 13.6Q36.7 13.6 35.4 12.2Q34.2 10.8 34.2 8.3Q34.2 6.7 34.8 5.5Q35.3 4.4 36.4 3.7Q37.5 3.1 39 3.1Q41.2 3.1 42.4 4.4Q43.6 5.8 43.6 8.4V9H36.8Q36.9 10.2 37.5 11Q38.1 11.7 39 11.7Q39.8 11.7 40.3 11.2Q40.8 10.8 40.9 10.1H43.5Q43.4 11.1 42.8 11.8Q42.3 12.6 41.4 13.1Q40.5 13.6 39 13.6ZM36.8 7.3H41Q40.9 6.1 40.4 5.5Q39.9 4.9 39 4.9Q38.1 4.9 37.5 5.5Q37 6.1 36.8 7.3Z"/>
+</svg>

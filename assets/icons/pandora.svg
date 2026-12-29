@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 140" role="img" aria-label="Pandora">
+<clipPath id="tile"><rect width="100" height="100" rx="23"/></clipPath>
+<g transform="translate(1 2)"><g clip-path="url(#tile)"><rect width="100" height="100" fill="#24103f"/><defs>
+    <linearGradient id="pot-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#c084fc" />
+      <stop offset="100%" stop-color="#7e22ce" />
+    </linearGradient>
+    <linearGradient id="key-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef08a" />
+      <stop offset="50%" stop-color="#facc15" />
+      <stop offset="100%" stop-color="#ca8a04" />
+    </linearGradient>
+  </defs><g transform="translate(5 10) scale(.74)"><g transform="translate(20, 8)">
+    <path d="M 38 32 Q 52 10 68 18 Q 58 28 52 34 Z" fill="#facc15" opacity="0.35" />
+    <g transform="translate(52, 8) rotate(32)">
+      <circle cx="10" cy="10" r="7" fill="none" stroke="url(#key-grad)" stroke-width="3" />
+      <circle cx="10" cy="10" r="2" fill="#facc15" />
+      <path d="M 17 10 L 36 10 M 28 10 L 28 16 M 34 10 L 34 15" stroke="url(#key-grad)" stroke-width="3" stroke-linecap="round" />
+    </g>
+    <g transform="translate(16, 18) rotate(-18)">
+      <rect x="4" y="4" width="44" height="6" rx="3" fill="url(#pot-grad)" stroke="#facc15" stroke-width="1" />
+      <path d="M 21 4 C 21 0, 31 0, 31 4" fill="none" stroke="#facc15" stroke-width="2" />
+    </g>
+    <path d="M 22 36 L 62 36 L 59 42 C 72 52, 72 82, 56 96 L 28 96 C 12 82, 12 52, 25 42 Z" fill="url(#pot-grad)" stroke="#e9d5ff" stroke-width="1.5" />
+    <path d="M 21 48 C 11 48, 11 64, 18 66" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round" />
+    <path d="M 63 48 C 73 48, 73 64, 66 66" fill="none" stroke="#c084fc" stroke-width="3" stroke-linecap="round" />
+    <line x1="21" y1="47" x2="63" y2="47" stroke="#facc15" stroke-width="1.5" stroke-dasharray="3,2" />
+    <line x1="23" y1="88" x2="61" y2="88" stroke="#facc15" stroke-width="1.5" />
+    <circle cx="42" cy="64" r="4.5" fill="#1e1b4b" stroke="#facc15" stroke-width="1.5" />
+    <path d="M 40.5 67 L 39.5 76 L 44.5 76 L 43.5 67 Z" fill="#facc15" />
+  </g>
+  </g></g><rect x=".5" y=".5" width="99" height="99" rx="22.5" fill="none" stroke="#8b949e" stroke-opacity=".35"/></g>
+<path fill="#747d87" transform="translate(13.9 113.4)" d="M0 13.3V0.3H5.4Q7.9 0.3 9.1 1.4Q10.2 2.5 10.2 4.2Q10.2 6 9.1 7.1Q8 8.2 5.4 8.2H2.8V13.3ZM2.8 6.1H5Q6.2 6.1 6.8 5.7Q7.4 5.3 7.4 4.2Q7.4 3.2 6.8 2.8Q6.2 2.4 5 2.4H2.8ZM15.4 13.5Q14 13.5 13.1 12.9Q12.2 12.2 11.7 11Q11.3 9.8 11.3 8.3Q11.3 6.8 11.7 5.6Q12.2 4.4 13.1 3.8Q14 3.1 15.4 3.1Q16.4 3.1 17.1 3.5Q17.8 4 18.1 4.6H18.5V3.3H21V13.3H18.5V12H18.1Q17.8 12.7 17.1 13.1Q16.4 13.5 15.4 13.5ZM16.1 11.6Q17.1 11.6 17.7 10.7Q18.3 9.9 18.3 8.3Q18.3 6.8 17.7 5.9Q17.1 5 16.1 5Q15.2 5 14.6 5.9Q14.1 6.7 14.1 8.3Q14.1 10 14.6 10.8Q15.2 11.6 16.1 11.6ZM23.5 13.3V3.3H26V4.8H26.4Q26.7 4.1 27.3 3.6Q27.9 3.1 29.1 3.1Q30.8 3.1 31.6 4.1Q32.5 5.2 32.5 7V13.3H29.8V7.4Q29.8 6.4 29.4 5.8Q29 5.3 28.2 5.3Q27.2 5.3 26.7 6Q26.2 6.8 26.2 7.9V13.3ZM38.1 13.5Q36.8 13.5 35.9 12.9Q35 12.2 34.6 11Q34.1 9.8 34.1 8.3Q34.1 6.8 34.6 5.6Q35 4.4 35.9 3.8Q36.8 3.1 38.1 3.1Q39.1 3.1 39.7 3.5Q40.4 3.8 40.7 4.4H41.1V0H43.8V13.3H41.3V12H40.9Q40.6 12.7 39.9 13.1Q39.2 13.5 38.1 13.5ZM38.9 11.6Q39.9 11.6 40.5 10.7Q41.1 9.9 41.1 8.3Q41.1 6.8 40.5 5.9Q39.9 5 38.9 5Q38 5 37.5 5.9Q36.9 6.7 36.9 8.3Q36.9 10 37.5 10.8Q38 11.6 38.9 11.6ZM50.6 13.6Q48.1 13.6 46.9 12.2Q45.6 10.7 45.6 8.3Q45.6 5.9 46.9 4.5Q48.1 3.1 50.6 3.1Q53.1 3.1 54.3 4.5Q55.5 5.9 55.5 8.3Q55.5 10.7 54.3 12.2Q53.1 13.6 50.6 13.6ZM50.6 11.8Q51.7 11.8 52.2 10.9Q52.7 10.1 52.7 8.3Q52.7 6.6 52.2 5.7Q51.7 4.9 50.6 4.9Q49.5 4.9 49 5.7Q48.4 6.6 48.4 8.3Q48.4 10.1 49 10.9Q49.5 11.8 50.6 11.8ZM57.3 13.3V3.3H59.7V5.2H60.1Q60.2 4.7 60.5 4.2Q60.8 3.8 61.4 3.5Q61.9 3.2 62.9 3.2H63.4V5.7H62.7Q61.2 5.7 60.6 6.4Q60 7.1 60 8.5V13.3ZM68.5 13.5Q67.1 13.5 66.2 12.9Q65.3 12.2 64.9 11Q64.5 9.8 64.5 8.3Q64.5 6.8 64.9 5.6Q65.4 4.4 66.2 3.8Q67.2 3.1 68.5 3.1Q69.6 3.1 70.2 3.5Q70.9 4 71.3 4.6H71.7V3.3H74.2V13.3H71.7V12H71.3Q70.9 12.7 70.2 13.1Q69.6 13.5 68.5 13.5ZM69.2 11.6Q70.2 11.6 70.9 10.7Q71.5 9.9 71.5 8.3Q71.5 6.8 70.9 5.9Q70.2 5 69.2 5Q68.3 5 67.8 5.9Q67.3 6.7 67.3 8.3Q67.3 10 67.8 10.8Q68.3 11.6 69.2 11.6Z"/>
+</svg>
