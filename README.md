@@ -1,16 +1,15 @@
-<p align="center">
-  <img src="assets/header.svg" alt="Rafa Serrano: iOS engineer, Swift, SwiftUI, UIKit; developer tools in Go and Python" width="100%">
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" alt="Rafa Serrano, iOS engineer" width="100%">
+  </picture>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/rafaelserranogamarra"><img src="https://img.shields.io/badge/LinkedIn-rafaelserranogamarra-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-  <a href="mailto:rafasrrg13@gmail.com"><img src="https://img.shields.io/badge/Email-rafasrrg13%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-  <img src="https://img.shields.io/badge/Open_to-remote_iOS_roles-2ea44f?style=for-the-badge" alt="Open to remote iOS roles">
-</p>
+Open to remote iOS roles. Find me on [LinkedIn](https://www.linkedin.com/in/rafaelserranogamarra) or at [rafasrrg13@gmail.com](mailto:rafasrrg13@gmail.com).
 
 iOS engineer on the Zara app, a single app that serves every market. I've worked on it since 2023 at Nomasystems, mostly in Swift, SwiftUI and UIKit. Before that I was an Oracle DBA.
 
-What pulls me in is how an app is put together: how it's split into modules, how it's tested and how its pieces depend on each other. Outside work I build developer tools in Go and Python, and an iOS app of my own. I ship them the way I'd want to receive them: CI on every pull request, tagged releases with a changelog, Homebrew formulae, and an `AGENTS.md` in each repository so coding agents start with the context they need.
+What pulls me in is how an app is put together: how it's split into modules, how it's tested and how its pieces depend on each other. Outside work I build developer tools in Swift, Go and Python, and an iOS app of my own. I ship them the way I'd want to receive them: CI on every pull request, tagged releases with a changelog, Homebrew formulae, and an `AGENTS.md` in each repository so coding agents start with the context they need.
 
 ## What I work on
 
@@ -46,6 +45,33 @@ A full-screen TUI plus a scriptable CLI that keep API keys, tokens and passwords
 
 ```bash
 brew install rafasg13/tap/pandora
+```
+
+### [xcpulse](https://github.com/RafaSG13/xcpulse) · what Xcode doesn't tell you
+
+<p align="center">
+  <a href="https://github.com/RafaSG13/xcpulse"><img src="https://raw.githubusercontent.com/RafaSG13/xcpulse/HEAD/assets/xcpulse-logo.svg" alt="xcpulse: a green X with one stroke drawn as a heartbeat trace" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/RafaSG13/xcpulse/releases"><img src="https://img.shields.io/github/v/release/RafaSG13/xcpulse?style=for-the-badge&color=10b981" alt="Latest release"></a>
+  <img src="https://img.shields.io/badge/Swift-6.4-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift 6.4">
+  <img src="https://img.shields.io/badge/macOS-15%2B-000000?style=for-the-badge&logo=apple&logoColor=white" alt="macOS 15 or later">
+</p>
+
+A CLI and a menu bar app that keep the build history Xcode discards, tell you when a scheme gets slower and show which parts of your app grew.
+
+- Records each build found in DerivedData once, by hand or every 10 minutes with a launchd agent.
+- `builds compare` sets the median of the last days against the days before and calls each scheme a regression, an improvement or noise; with too few builds it says so.
+- Measures `.app`, `.ipa` and `.xcarchive` bundles, and the iOS apps your builds produce, so `size diff` shows what changed.
+- Simulator shortcuts: saved deep links and pushes, permissions, a clean status bar, screenshots and recordings.
+- The menu bar shows today's waiting time; its panel adds the week, slower schemes, size changes and simulator buttons.
+- No network. The history is a JSONL file you can read, grep and delete.
+
+```bash
+git clone https://github.com/RafaSG13/xcpulse && cd xcpulse
+make install       # the xcpulse command
+make install-bar   # the menu bar app
 ```
 
 ### [Flare](https://github.com/RafaSG13/flare) · evaluate and optimize coding-agent harnesses
@@ -116,26 +142,6 @@ Expense, income and shared-money tracker, my university final project rebuilt as
 - Monthly and per-category budgets with notifications at 80 % and 100 %, period comparisons with projections, spending insights and CSV export.
 - An App Intent to log an expense from Siri, Shortcuts, Spotlight or the Action button.
 - Shared components in a local SPM design-system package; logic covered by 169 Swift Testing tests.
-
-### [NavigatorUI](https://github.com/RafaSG13/NavigatorUI) · navigation for SwiftUI on UINavigationController
-
-<p align="center">
-  <a href="https://github.com/RafaSG13/NavigatorUI"><img src="https://raw.githubusercontent.com/RafaSG13/NavigatorUI/HEAD/assets/banner.svg" alt="NavigatorUI: SwiftUI navigation built on UINavigationController" width="100%"></a>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/iOS-16%2B-000000?style=for-the-badge&logo=apple&logoColor=white" alt="iOS 16+">
-  <img src="https://img.shields.io/badge/Swift-6.1-F05138?style=for-the-badge&logo=swift&logoColor=white" alt="Swift 6.1">
-  <img src="https://img.shields.io/badge/dependencies-none-2ea44f?style=for-the-badge" alt="No dependencies">
-</p>
-
-A navigation library for SwiftUI apps that does not use `NavigationStack`: every stack is a real `UINavigationController` and every screen a `UIHostingController`, so the stack can be inspected, pops can be intercepted and transitions customized, while screens stay plain SwiftUI views.
-
-- Calls are queued and run one at a time, each after the previous transition ends, so `push(a); push(b); present(c)` is safe, even before the UI exists.
-- Pop guards for the back button, swipe-back and programmatic pops; `setStack`, `pop(to:)` and stack inspection.
-- Sheets and full-screen covers, each with its own navigator and stack, and `onDismiss`.
-- Deep links with URL patterns, multi-screen stacks, sheets followed by pushes inside them, universal links and cold start.
-- Custom transitions, an event stream for analytics, feature modules that own their routes, no dependencies. Documented with diagrams, an architecture guide and an example app with UI tests.
 
 ## Stack
 
