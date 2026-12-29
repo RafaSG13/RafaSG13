@@ -1,7 +1,7 @@
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/name-dark.svg">
-    <img src="assets/name-light.svg" alt="Rafa Serrano" width="440">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img src="assets/header-light.svg" alt="Rafa Serrano, iOS engineer" width="100%">
   </picture>
 </p>
 
