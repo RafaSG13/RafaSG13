@@ -7,14 +7,6 @@
 
 Open to remote iOS roles. Find me on [LinkedIn](https://www.linkedin.com/in/rafaelserranogamarra) or at [rafasrrg13@gmail.com](mailto:rafasrrg13@gmail.com).
 
-<p>
-  <a href="https://github.com/RafaSG13/Pandora"><img src="assets/icons/pandora.svg" alt="Pandora" width="17%"></a>
-  <a href="https://github.com/RafaSG13/xcpulse"><img src="assets/icons/xcpulse.svg" alt="xcpulse" width="17%"></a>
-  <a href="https://github.com/RafaSG13/flare"><img src="assets/icons/flare.svg" alt="Flare" width="17%"></a>
-  <a href="https://github.com/RafaSG13/Minimal"><img src="assets/icons/minimal.svg" alt="minimal" width="17%"></a>
-  <a href="https://github.com/RafaSG13/ios-messup"><img src="assets/icons/messup.svg" alt="Messup" width="17%"></a>
-</p>
-
 iOS engineer on the Zara app, a single app that serves every market. I've worked on it since 2023 at Nomasystems, mostly in Swift, SwiftUI and UIKit. Before that I was an Oracle DBA.
 
 What pulls me in is how an app is put together: how it's split into modules, how it's tested and how its pieces depend on each other. Outside work I build developer tools in Swift, Go and Python, and an iOS app of my own. I ship them the way I'd want to receive them: CI on every pull request, tagged releases with a changelog, Homebrew formulae, and an `AGENTS.md` in each repository so coding agents start with the context they need.
